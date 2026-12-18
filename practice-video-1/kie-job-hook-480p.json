@@ -1,0 +1,14 @@
+{
+  "taskId": "e355f464b95f86353ffe331a3d36d225",
+  "model": "infinitalk/from-audio",
+  "resolution": "480p",
+  "image_url": "https://tempfile.redpandaai.co/kieai/12550292/ugc/inputs/avatar-still.jpg",
+  "audio_url": "https://tempfile.redpandaai.co/kieai/12550292/ugc/inputs/hook-audio.mp3",
+  "prompt": "A young male tech creator with wire-rimmed glasses sitting at a desk, holding a small wireless lavalier microphone near his chin and a pen in his other hand, speaking with a clear, composed, conversational delivery, natural facial expressions, accurate lip sync, subtle head nods, and steady handheld-style UGC framing.",
+  "credits_before": 80.0,
+  "state": "fail",
+  "created_at": "2026-12-18T15:15:50.866560+00:00",
+  "failCode": "500",
+  "failMsg": "ConnectException: Operation timed out (Connection timed out)",
+  "completed_at": "2026-12-18T15:18:04.277422+00:00"
+}

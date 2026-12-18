@@ -1,0 +1,15 @@
+{
+  "taskId": "3ffbdeba45dd7ca6632b18e79a5f37cc",
+  "model": "longcat/avatar-1-6",
+  "resolution": "480p",
+  "image_url": "https://tempfile.redpandaai.co/kieai/12550292/ugc/inputs/avatar-still.jpg",
+  "audio_url": "https://tempfile.redpandaai.co/kieai/12550292/ugc/inputs/hook-audio.mp3",
+  "prompt": "A young male tech creator with wire-rimmed glasses sitting at a desk, holding a small wireless lavalier microphone near his chin and a pen in his other hand, speaking with a clear, composed, conversational delivery, natural facial expressions, accurate lip sync, subtle head nods, and steady handheld-style UGC framing.",
+  "credits_before": 80.0,
+  "state": "success",
+  "created_at": "2026-12-18T15:21:15.007063+00:00",
+  "result_url": "https://tempfile.aiquickdraw.com/js/y1/460f181b2b9d6d90a24342b5.mp4",
+  "completed_at": "2026-12-18T15:24:22.168037+00:00",
+  "credits_after": 51.2,
+  "credits_spent": 28.8
+}

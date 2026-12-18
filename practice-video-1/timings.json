@@ -1,0 +1,68 @@
+{
+  "voice": {
+    "name": "Kyle - Clear, Balanced and Neutral",
+    "voice_id": "GhkQkxbimoIykF4iGYqh"
+  },
+  "slice_points": {
+    "hook_end": 5.583,
+    "body_start": 6.06
+  },
+  "total_aligned_end": 18.435,
+  "beats": {
+    "hook": {
+      "text": "Stop tracking job applications in a messy spreadsheet\u2014seriously, it's 2026.",
+      "abs_start": 0.0,
+      "abs_end": 5.553,
+      "duration": 5.553
+    },
+    "beat_1_agent": {
+      "text": "I switched to Kanscout. Its AI agent scouts matching roles automatically,",
+      "abs_start": 6.09,
+      "abs_end": 10.544,
+      "duration": 4.454,
+      "rel_to_body_start": 0.03,
+      "rel_to_body_end": 4.484
+    },
+    "beat_2_kanban_drag": {
+      "text": "and drops everything into a clean Kanban board you drag forward.",
+      "abs_start": 10.781,
+      "abs_end": 14.111,
+      "duration": 3.33,
+      "rel_to_body_start": 4.721,
+      "rel_to_body_end": 8.051
+    },
+    "beat_3_analytics": {
+      "text": "Every interview, salary, and offer\u2014tracked in one place.",
+      "abs_start": 14.627,
+      "abs_end": 18.435,
+      "duration": 3.808,
+      "rel_to_body_start": 8.567,
+      "rel_to_body_end": 12.375
+    }
+  },
+  "tightened_durations": {
+    "hook_audio_mp3": 4.8,
+    "body_audio_mp3": 10.219,
+    "voiceover_15s_mp3": 15.118
+  },
+  "tightened_body_beats": {
+    "beat_1_agent": {
+      "text": "I switched to Kanscout. Its AI agent scouts matching roles automatically,",
+      "start_in_body": 0.0,
+      "end_in_body": 3.714,
+      "duration": 3.714
+    },
+    "beat_2_kanban_drag": {
+      "text": "and drops everything into a clean Kanban board you drag forward.",
+      "start_in_body": 3.834,
+      "end_in_body": 6.809,
+      "duration": 2.975
+    },
+    "beat_3_analytics": {
+      "text": "Every interview, salary, and offer\u2014tracked in one place.",
+      "start_in_body": 6.929,
+      "end_in_body": 10.219,
+      "duration": 3.29
+    }
+  }
+}
